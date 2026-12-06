@@ -45,6 +45,19 @@ Automated tests reside in tests/AdventureGame.Tests. The cumulative requirement 
 - tests/AdventureGame.Tests: xUnit tests.
 - RTM.MD: requirement coverage and verification log.
 
+## Lesson 02 — Items, Take, Drop, and Inventory
+
+Gallery contains Old Coin and Copper Ring; Archive contains Brass Token.
+
+| Command | Purpose |
+|---|---|
+| TAKE <item name> | Pick up an item from the current room. |
+| DROP <item name> | Leave a carried item in the current room. |
+| INVENTORY | List carried items and their descriptions. |
+
+Items retain their identity when transferred and persist in their current location during the session. Item names are case-insensitive and may contain multiple words.
+
 ## Progress
 
-Lesson 01: source and tests prepared; verification pending. Subsequent lessons expand the same solution.
+- Lesson 01: Dungeon and Player.
+- Lesson 02: Items and Inventory; run build, test and manual checks before committing.
