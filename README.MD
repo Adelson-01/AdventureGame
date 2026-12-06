@@ -81,6 +81,10 @@ Storage contains a noncollectible Lever. INTERACT LEVER creates the reciprocal n
 
 Workshop has a Goblin guarding its east exit to Inner Hall. The first guarded attempt wounds the player without moving; a second defeats the player. Other exits and LOOK/INVENTORY are safe.
 
+## Lesson 09 — Potions and Weapons
+
+Storage contains Weapon and Workshop contains Potion. USE POTION heals a wounded player and consumes the carried Potion. USE WEAPON ON GOBLIN defeats the local Goblin, allowing eastward travel to Inner Hall. Ordinary Items, Lamp, Potion and Weapon share the virtual TryUse operation.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
@@ -90,4 +94,5 @@ Workshop has a Goblin guarding its east exit to Inner Hall. The first guarded at
 - Lesson 05: Lamp.
 - Lesson 06: Doors, Keys and Locks.
 - Lesson 07: Levers and World-State.
-- Lesson 08: Goblins; verify build, tests and manual gameplay before committing.
+- Lesson 08: Goblins.
+- Lesson 09: Potions and Weapons; verify build, tests and manual gameplay before committing.
