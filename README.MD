@@ -69,10 +69,15 @@ The same gameplay commands now implement ICommand. Program locates a command by 
 
 TAKE LAMP in Gallery and USE LAMP to toggle it. An active carried or dropped lamp illuminates its current room. A carried inactive lamp can be safely reactivated in darkness. LOOK redisplays the room.
 
+## Lesson 06 — Doors, Keys and Locks
+
+Storage is east of Gallery, blocked by the locked Iron Door. Use an active Lamp to find the Iron Key in Archive, carry it back to Gallery, and OPEN IRON DOOR. The key is not consumed; the same door stays open in both directions.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
 - Lesson 02: Items and Inventory; build and 32 tests passed.
 - Lesson 03: Darkness and Grue.
 - Lesson 04: Command Refactoring.
-- Lesson 05: Lamp; verify build, tests and manual gameplay before committing.
+- Lesson 05: Lamp.
+- Lesson 06: Doors, Keys and Locks; verify build, tests and manual gameplay before committing.
