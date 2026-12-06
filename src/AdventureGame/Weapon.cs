@@ -2,7 +2,7 @@ using System;
 
 namespace AdventureGame;
 
-public class Weapon : Item
+public class Weapon : SpecializedItem
 {
 	public Weapon(string name, string description) : base(name, description)
 	{

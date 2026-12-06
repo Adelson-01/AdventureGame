@@ -1,6 +1,6 @@
 namespace AdventureGame;
 
-public class Lamp : Item
+public class Lamp : SpecializedItem
 {
 	public bool IsOn { get; private set; }
 

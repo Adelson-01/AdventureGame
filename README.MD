@@ -13,7 +13,7 @@ COMP2400 — Project 01. A C# console adventure developed incrementally through 
 Clone the public URL shown on the repository's GitHub Code menu, then open a terminal in the cloned AdventureGame folder:
 
 ```sh
-git clone <public-repository-url>
+git clone https://github.com/Adelson-01/AdventureGame.git
 cd AdventureGame
 dotnet restore
 dotnet build
@@ -21,7 +21,7 @@ dotnet test
 dotnet run --project src/AdventureGame
 ```
 
-Replace the placeholder with the repository's real URL, without angle brackets.
+Repository: https://github.com/Adelson-01/AdventureGame
 
 ## Lesson 01 — Dungeon and Player
 
@@ -85,6 +85,44 @@ Workshop has a Goblin guarding its east exit to Inner Hall. The first guarded at
 
 Storage contains Weapon and Workshop contains Potion. USE POTION heals a wounded player and consumes the carried Potion. USE WEAPON ON GOBLIN defeats the local Goblin, allowing eastward travel to Inner Hall. Ordinary Items, Lamp, Potion and Weapon share the virtual TryUse operation.
 
+## Lesson 10 — Treasure and Victory
+
+Open Treasure Chest in Inner Hall with the Chest Key, then TAKE TREASURE to win. The chest and the door implement IOpenable. Lever implements IInteractable. SpecializedItem is an abstract Item subtype used by Lamp, Potion and Weapon.
+
+### Winning route
+
+```text
+GO EAST
+TAKE LAMP
+USE LAMP
+GO NORTH
+TAKE IRON KEY
+GO SOUTH
+OPEN IRON DOOR
+GO EAST
+TAKE WEAPON
+INTERACT LEVER
+GO NORTH
+GO EAST
+TAKE POTION
+USE POTION
+USE WEAPON ON GOBLIN
+GO EAST
+OPEN TREASURE CHEST
+TAKE CHEST KEY
+OPEN TREASURE CHEST
+LOOK
+TAKE TREASURE
+```
+
+### Additional GDD baseline scenarios
+
+- Wooden Door starts unlocked but closed, connecting Archive west to Alcove. Take and turn on Lamp in Gallery, enter Archive, try GO WEST (blocked), then OPEN WOODEN DOOR and GO WEST (no key needed).
+- For unsafe alternative exit: from illuminated Archive open Wooden Door, turn off Lamp, and try GO WEST. Grue interrupts because west is not the actual retreat.
+- Spare Lamp in Alcove allows the off-dropped-lamp scenario: carry switched-on Lamp into Archive; open Wooden Door, go west, take and turn on Spare Lamp, go east, turn off and drop Lamp, turn off Spare Lamp. TAKE LAMP or USE LAMP then triggers Grue. Start a separate game for each terminal attempt.
+- To demonstrate Grue defeat, enter Archive without light and try LOOK or GO UP. To demonstrate Goblin defeat, approach Workshop and attempt GO EAST twice without healing or defeating the guard.
+- QUIT exits normally in any room.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
@@ -95,4 +133,5 @@ Storage contains Weapon and Workshop contains Potion. USE POTION heals a wounded
 - Lesson 06: Doors, Keys and Locks.
 - Lesson 07: Levers and World-State.
 - Lesson 08: Goblins.
-- Lesson 09: Potions and Weapons; verify build, tests and manual gameplay before committing.
+- Lesson 09: Potions and Weapons.
+- Lesson 10: Treasure Chests and Victory; verify final build, tests and manual gameplay before committing.
