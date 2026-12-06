@@ -61,8 +61,13 @@ Items retain their identity when transferred and persist in their current locati
 
 Archive is normally dark. On entry its description, exits and items are hidden. Only QUIT and an actual retreat (GO SOUTH from Archive) are safe well-formed commands in darkness. Malformed commands do not trigger the hazard. Other well-formed attempts cause a Grue defeat before their normal effects.
 
+## Lesson 04 — Command Refactoring
+
+The same gameplay commands now implement ICommand. Program locates a command by verb, checks its syntax, applies the Grue hazard, and dispatches Execute through the interface. Each command class provides its own behavior and narration. QUIT remains a session command in Program.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
 - Lesson 02: Items and Inventory; build and 32 tests passed.
-- Lesson 03: Darkness and Grue; verify build, tests and manual gameplay before committing.
+- Lesson 03: Darkness and Grue.
+- Lesson 04: Command Refactoring; verify build, tests and manual gameplay before committing.
