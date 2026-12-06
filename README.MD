@@ -65,9 +65,14 @@ Archive is normally dark. On entry its description, exits and items are hidden. 
 
 The same gameplay commands now implement ICommand. Program locates a command by verb, checks its syntax, applies the Grue hazard, and dispatches Execute through the interface. Each command class provides its own behavior and narration. QUIT remains a session command in Program.
 
+## Lesson 05 — Lamp
+
+TAKE LAMP in Gallery and USE LAMP to toggle it. An active carried or dropped lamp illuminates its current room. A carried inactive lamp can be safely reactivated in darkness. LOOK redisplays the room.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
 - Lesson 02: Items and Inventory; build and 32 tests passed.
 - Lesson 03: Darkness and Grue.
-- Lesson 04: Command Refactoring; verify build, tests and manual gameplay before committing.
+- Lesson 04: Command Refactoring.
+- Lesson 05: Lamp; verify build, tests and manual gameplay before committing.
