@@ -77,6 +77,10 @@ Storage is east of Gallery, blocked by the locked Iron Door. Use an active Lamp 
 
 Storage contains a noncollectible Lever. INTERACT LEVER creates the reciprocal north/south passage to Workshop. Repeated interactions do not recreate the rooms or change the enabled passage.
 
+## Lesson 08 — Goblins
+
+Workshop has a Goblin guarding its east exit to Inner Hall. The first guarded attempt wounds the player without moving; a second defeats the player. Other exits and LOOK/INVENTORY are safe.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
@@ -85,4 +89,5 @@ Storage contains a noncollectible Lever. INTERACT LEVER creates the reciprocal n
 - Lesson 04: Command Refactoring.
 - Lesson 05: Lamp.
 - Lesson 06: Doors, Keys and Locks.
-- Lesson 07: Levers and World-State; verify build, tests and manual gameplay before committing.
+- Lesson 07: Levers and World-State.
+- Lesson 08: Goblins; verify build, tests and manual gameplay before committing.
