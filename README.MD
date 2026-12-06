@@ -57,7 +57,12 @@ Gallery contains Old Coin and Copper Ring; Archive contains Brass Token.
 
 Items retain their identity when transferred and persist in their current location during the session. Item names are case-insensitive and may contain multiple words.
 
+## Lesson 03 — Darkness and Grue
+
+Archive is normally dark. On entry its description, exits and items are hidden. Only QUIT and an actual retreat (GO SOUTH from Archive) are safe well-formed commands in darkness. Malformed commands do not trigger the hazard. Other well-formed attempts cause a Grue defeat before their normal effects.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
-- Lesson 02: Items and Inventory; run build, test and manual checks before committing.
+- Lesson 02: Items and Inventory; build and 32 tests passed.
+- Lesson 03: Darkness and Grue; verify build, tests and manual gameplay before committing.
