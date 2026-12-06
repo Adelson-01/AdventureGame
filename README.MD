@@ -73,6 +73,10 @@ TAKE LAMP in Gallery and USE LAMP to toggle it. An active carried or dropped lam
 
 Storage is east of Gallery, blocked by the locked Iron Door. Use an active Lamp to find the Iron Key in Archive, carry it back to Gallery, and OPEN IRON DOOR. The key is not consumed; the same door stays open in both directions.
 
+## Lesson 07 — Levers and World-State
+
+Storage contains a noncollectible Lever. INTERACT LEVER creates the reciprocal north/south passage to Workshop. Repeated interactions do not recreate the rooms or change the enabled passage.
+
 ## Progress
 
 - Lesson 01: Dungeon and Player.
@@ -80,4 +84,5 @@ Storage is east of Gallery, blocked by the locked Iron Door. Use an active Lamp 
 - Lesson 03: Darkness and Grue.
 - Lesson 04: Command Refactoring.
 - Lesson 05: Lamp.
-- Lesson 06: Doors, Keys and Locks; verify build, tests and manual gameplay before committing.
+- Lesson 06: Doors, Keys and Locks.
+- Lesson 07: Levers and World-State; verify build, tests and manual gameplay before committing.
